@@ -17,3 +17,4 @@ Kho lưu trữ mã nguồn nghiên cứu, thực hành kỹ thuật AI Agent, Pr
 ## Tiến độ thực hiện
 
 - [x] **15/12/2026 — Ngày 01:** Giải phẫu vòng lặp AI Agent (ReAct Loop), cơ chế Memory & Guardrails (`giai-doan-1-ai-agent/ngay-01-vong-lap-agent/`)
+- [x] **16/12/2026 — Ngày 02:** Kết nối Bộ não LLM thật (Gemini API), Structured Outputs (`Pydantic`) & Xử lý Edge-cases (`giai-doan-1-ai-agent/ngay-02-gemini-brain/`)
